@@ -26,3 +26,4 @@ func TestCompletionTemplate(t *testing.T) {
 	a.NotEmpty(result)
 	t.Log(result)
 }
+// chore: wip
