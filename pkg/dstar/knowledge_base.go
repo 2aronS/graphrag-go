@@ -5,3 +5,5 @@ type (
 		// VectorDB qdrant.VectorDB
 	}
 )
+
+func helper_z209(x int) int { return x }
