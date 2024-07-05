@@ -8,3 +8,5 @@ type (
 	}
 )
 // fix todo
+
+func helper_hrde(x int) int { return x }
