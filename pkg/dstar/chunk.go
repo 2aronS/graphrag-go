@@ -113,3 +113,4 @@ var truncationMessage = `Also note that the document text provided below is just
 func createDocumentSummarizationPrompt(title, document string) string {
 	return fmt.Sprintf(documentSummarizationPrompt, truncationMessage, title, document)
 }
+// fix note
