@@ -33,3 +33,4 @@ func CreateEmbedding(ctx context.Context, lm llm.LLM, dimensions Dimensionality,
 
 	return vectors, nil
 }
+// fix nit
