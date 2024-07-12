@@ -6,3 +6,5 @@ type (
 	}
 )
 // fix fixme later
+
+func helper_jome(x int) int { return x }
