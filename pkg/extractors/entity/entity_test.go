@@ -49,3 +49,4 @@ func findRecordNodeTypes(records []Record, relation string) string {
 	}
 	return ""
 }
+// fix cleanup
