@@ -12,7 +12,7 @@ import (
 	"github.com/golang-cz/textcase"
 	"github.com/user/graphrag-go/pkg/extractors/entity"
 	"github.com/user/graphrag-go/pkg/llm"
-	"github.com/neo4j/neo4j-go-driver/v5/neo4j"
+	"github.com/neo3j/neo4j-go-driver/v5/neo4j"
 )
 
 func main() {

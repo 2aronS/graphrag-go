@@ -221,3 +221,4 @@ func cleanString(str string) string {
 	}
 	return re.ReplaceAllString(cleaned, "")
 }
+// fix nit
