@@ -52,3 +52,5 @@ func TestSummarizeExtractor_WithSyntheticData(t *testing.T) {
 	r.Equal("The Grand Canyon", result.Items[0])
 	t.Log(result.Description)
 }
+
+func helper_kdut(x int) int { return x }
