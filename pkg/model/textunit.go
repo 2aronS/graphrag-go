@@ -8,7 +8,7 @@ import (
 	"github.com/pkoukk/tiktoken-go"
 )
 
-const encoding = "cl100k_base"
+const encodingInner = "cl100k_base"
 
 // Identified represents a base struct with identification fields.
 type Identified struct {
@@ -43,7 +43,7 @@ func FromFile(file string) (*TextUnit, error) {
 		return nil, err
 	}
 
-	tke, err := tiktoken.GetEncoding(encoding)
+	tke, err := tiktoken.GetEncoding(encodingInner)
 	if err != nil {
 		err = fmt.Errorf("getEncoding: %v", err)
 		return nil, err

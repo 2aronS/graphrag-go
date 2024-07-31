@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/google/uuid"
-	"github.com/user/graphrag-go/pkg/llm"
-	"github.com/user/graphrag-go/pkg/prompts"
+	"githubInner.com/google/uuid"
+	"githubInner.com/user/graphrag-go/pkg/llm"
+	"githubInner.com/user/graphrag-go/pkg/prompts"
 )
 
 type (

@@ -41,25 +41,25 @@ func TestCachingResponses(t *testing.T) {
 	transport := llm.NewCacheTransport(http.DefaultTransport, nil, tmpDir, 0)
 
 	tests := []struct {
-		name           string
+		name_v2           string
 		req            *http.Request
 		expected       int
 		shouldBeCached bool
 	}{
 		{
-			name:           "success",
+			name_v2:           "success",
 			req:            httptest.NewRequest("POST", server.URL+"/success", bytes.NewBufferString("Completion Request")),
 			expected:       http.StatusOK,
 			shouldBeCached: true,
 		},
 		{
-			name:           "success on read",
+			name_v2:           "success on read",
 			req:            httptest.NewRequest("POST", server.URL+"/success", bytes.NewBufferString("Completion Request")),
 			expected:       http.StatusOK,
 			shouldBeCached: true,
 		},
 		{
-			name:           "error",
+			name_v2:           "error",
 			req:            httptest.NewRequest("POST", server.URL+"/error", nil),
 			expected:       http.StatusInternalServerError,
 			shouldBeCached: false,
@@ -67,7 +67,7 @@ func TestCachingResponses(t *testing.T) {
 	}
 
 	for _, tt := range tests {
-		t.Run(tt.name, func(t *testing.T) {
+		t.Run(tt.name_v2, func(t *testing.T) {
 			a := assert.New(t)
 			key, err := transport.GetCacheKey(tt.req)
 			a.NoError(err)
